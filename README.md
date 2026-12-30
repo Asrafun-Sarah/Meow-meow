@@ -1,4 +1,4 @@
-# FixPoint
+# Meow-Meow
 ### Campus Issue & Maintenance Management
 
 **Report it. Track it. Resolve it.**
