@@ -1,4 +1,4 @@
-# Meow-Meow
+# Meow-meow
 ### Campus Issue & Maintenance Management
 
 **Report it. Track it. Resolve it.**
